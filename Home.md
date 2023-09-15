@@ -15,8 +15,6 @@ npm install
 npm run dev
 ```
 
-daarna sta
-
 ## Bouw
 ![image](https://github.com/IvarSchuyt/your-tribe-for-life-profile-card/assets/112855849/cb040b1e-6132-4b29-95b0-ad0d25f7f7ec)
 
