@@ -37,7 +37,7 @@ Ik heb voor ik met bouwen begon had ik in figma een snel ontwerp gemaakt. Daarna
 </section>
 
 ```
-Ik begon het maken van mijn profilecard met het bouwen van de content. Eerst voerde ik alles in als aparte fields binnen een slice.
+Ik begon het maken van mijn profilecard met het bouwen van de content. Eerst voerde ik alles in als aparte fields binnen een slice. Vervolgens keek ik bij de code snippets op prismic en kopieerde ik de fields naar mijn code. Hierna voegde ik styling toe aan de pagina.
 
 # Integreren
 # Testen
