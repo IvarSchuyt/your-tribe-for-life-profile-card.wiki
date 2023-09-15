@@ -37,7 +37,7 @@ Ik heb voor ik met bouwen begon had ik in figma een snel ontwerp gemaakt. Daarna
 </section>
 
 ```
-Ik begon het maken van mijn profilecard met het bouwen van de content. 
+Ik begon het maken van mijn profilecard met het bouwen van de content. Eerst voerde ik alles in als aparte fields binnen een slice.
 
 # Integreren
 # Testen
