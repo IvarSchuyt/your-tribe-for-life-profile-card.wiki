@@ -5,6 +5,17 @@ Ik heb voordat ik begon met het bouwen van de profilecard heb ik veel gekeken na
 ![image](https://github.com/IvarSchuyt/your-tribe-for-life-profile-card/assets/112855849/222ac3f8-8799-43ed-aaed-0928024512ba)
 Ik heb voor ik met bouwen begon had ik in figma een snel ontwerp gemaakt. Daarna had ik op internet voor inspiratie gezocht en deze foto gevonden waar ik mijn kaart op ga baseren.
 # Bouwen
+## Setup
+Als eerste installeerde ik svelte.
+
+```
+npm create svelte@latest myapp
+cd myapp
+npm install
+npm run dev
+```
+
+## Bouw
 ![image](https://github.com/IvarSchuyt/your-tribe-for-life-profile-card/assets/112855849/cb040b1e-6132-4b29-95b0-ad0d25f7f7ec)
 
 ``` svelte
