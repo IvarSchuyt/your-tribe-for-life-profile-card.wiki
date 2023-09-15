@@ -4,5 +4,39 @@ Ik heb voordat ik begon met het bouwen van de profilecard heb ik veel gekeken na
 ![image](https://github.com/IvarSchuyt/your-tribe-for-life-profile-card/assets/112855849/222ac3f8-8799-43ed-aaed-0928024512ba)
 # Bouwen
 ![image](https://github.com/IvarSchuyt/your-tribe-for-life-profile-card/assets/112855849/cb040b1e-6132-4b29-95b0-ad0d25f7f7ec)
+
+``` svelte
+<section class="content">
+	<PrismicRichText
+	field={slice.primary.content}
+	components={{
+		label: Label
+	}}
+	/>
+</section>
+
+<section class="profilepicture">
+	<PrismicImage field={slice.primary.profilepicture} />
+</section>
+
+<section class="name">
+	<PrismicRichText field={slice.primary.name} />
+</section>
+
+<section class="skills">
+	{slice.primary.skill1}
+	{slice.primary.skill2}
+	{slice.primary.skill3}
+</section>
+
+<section class="links">
+	<PrismicLink field={slice.primary.LinkGithub}>Github</PrismicLink>
+	<PrismicLink field={slice.primary.LinkInstagram}>Instagram</PrismicLink>
+	<PrismicLink field={slice.primary.LinkEmail}>Email</PrismicLink>
+</section>
+
+```
+ 
+
 # Integreren
 # Testen
