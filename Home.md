@@ -1,4 +1,5 @@
 # Analyse
+Als profilecard wou ik deze sprint een betere versie van mijn oude maken.
 Ik heb voordat ik begon met het bouwen van de profilecard heb ik veel gekeken naar de [wiki](https://github.com/moonlightlizaa/your-tribe-for-life-profile-card/wiki/Bouwen) van Eliza, waar ze uitlegde over prismic.
 # Ontwerp
 ![image](https://github.com/IvarSchuyt/your-tribe-for-life-profile-card/assets/112855849/222ac3f8-8799-43ed-aaed-0928024512ba)
