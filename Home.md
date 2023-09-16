@@ -55,7 +55,7 @@ Ik begon het maken van mijn profilecard met het bouwen van de content. Eerst voe
 
 # Integreren
 # Testen
-Ik merkte tijdens het testen van mijn site dat er ergens een margin was waardoor er een witte rand op de pagina was. Dit heb ik opgelost door in app.html inline styling toe te voegen.
+Ik merkte tijdens het testen van mijn site dat er ergens een margin was waardoor er een witte rand op de pagina was. Dit heb ik opgelost door in app.html styling toe te voegen.
 
 ``` html
 
