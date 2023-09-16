@@ -53,6 +53,13 @@ npm run dev
 ```
 Ik begon het maken van mijn profilecard met het bouwen van de content. Eerst voerde ik alles in als aparte fields binnen een slice. Vervolgens keek ik bij de code snippets op prismic en kopieerde ik de fields naar mijn code. Hierna voegde ik styling toe aan de pagina.
 
+Ik wou zwarte en witte png's grijs maken in css, dit deed ik met de volgende code.
+
+``` css
+filter: invert(0.5);
+```
+
+
 # Integreren
 # Testen
 Ik merkte tijdens het testen van mijn site dat er ergens een margin was waardoor er een witte rand op de pagina was. Dit heb ik opgelost door in app.html styling toe te voegen.
