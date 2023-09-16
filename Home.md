@@ -58,6 +58,7 @@ Ik begon het maken van mijn profilecard met het bouwen van de content. Eerst voe
 Ik merkte tijdens het testen van mijn site dat er ergens een margin was waardoor er een witte rand op de pagina was. Dit heb ik opgelost door in app.html inline styling toe te voegen.
 
 ``` html
+
 <!DOCTYPE html>
 <html lang="en">
 	<head>
@@ -69,12 +70,13 @@ Ik merkte tijdens het testen van mijn site dat er ergens een margin was waardoor
 	<body data-sveltekit-preload-data="hover">
 		<div style="display: contents">%sveltekit.body%</div>
 	</body>
-	<style>
-		* {
-			margin: 0;
-		}
-	</style>
 </html>
+
+<style>
+	* {
+		margin: 0;
+	}
+</style>
 
 ```
 
