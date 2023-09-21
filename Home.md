@@ -80,7 +80,7 @@ export default {
 };
 ```
 
-In mijn +page.server.js heb ik mijn export const prerender = true; gewijzigd naar export const prerender = 'auto';
+In mijn `+page.server.js` heb ik mijn `export const prerender = true;` gewijzigd naar `export const prerender = 'auto';`
 
 Hierna ging ik naar [Vercel](https://vercel.com/) en deployde ik het project.
 
