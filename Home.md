@@ -58,6 +58,7 @@ Ik wou zwarte en witte png's grijs maken in css, dit deed ik met de volgende cod
 ``` css
 filter: invert(0.5);
 ```
+![image](https://github.com/IvarSchuyt/your-tribe-for-life-profile-card/assets/112855849/8787475a-74e0-41b4-b077-1cff8a18fcfc)
 
 
 # Integreren
