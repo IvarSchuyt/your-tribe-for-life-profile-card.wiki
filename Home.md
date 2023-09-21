@@ -62,6 +62,28 @@ filter: invert(0.5);
 
 
 # Integreren
+Tijden het integreren van mijn site met Vercel liep ik tegen veel problemen aan. Ik heb meerdere nieuwe repo's op github en prismic gemaakt en uiteindelijk met hulp van teamgenoten en een docent lukte het. Ik leg nu de stappen uit die ik doorliep: 
+Eerst voerde ik dit in in mijn terminal: 
+```
+npm i -D @sveltejs/adapter-vercel
+```
+Daarna verving ik de code in svelte.config.js met het volgende:
+```
+import adapter from '@sveltejs/adapter-vercel';
+
+export default {
+	kit: {
+		adapter: adapter({
+			// see the 'Deployment configuration' section below
+		})
+	}
+};
+```
+
+In mijn +page.server.js heb ik mijn export const prerender = true; gewijzigd naar export const prerender = 'auto';
+
+Hierna ging ik naar [Vercel](https://vercel.com/) en deployde ik het project.
+
 # Testen
 Ik merkte tijdens het testen van mijn site dat er ergens een margin was waardoor er een witte rand op de pagina was. Dit heb ik opgelost door in app.html styling toe te voegen.
 
